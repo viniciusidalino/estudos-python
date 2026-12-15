@@ -38,7 +38,7 @@ if forma_pagto == 1:
     valor_com_desconto = valor_compra - valor_compra * (10 / 100)
     print(f'Sua compra ficou R${valor_com_desconto:.2f} com 10% de desconto no PIX')
 elif forma_pagto == 2:
-    print('FORMA DE PAGAMENTO: [2] CARTÃO A VISTA')
+    print('FORMA DE PAGAMENTO: [2] CARTÃO À VISTA')
     print(f'Valor da compra: R${valor_compra:.2f} (SEM DESCONTO)')
 elif forma_pagto == 3:
     print('FORMA DE PAGAMENTO: [3] CARTÃO EM 3x')
